@@ -1,0 +1,1 @@
+{"name":"creditlens-dashboard","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"lucide-react":"0.511.0","react":"18.3.1","react-dom":"18.3.1","recharts":"2.15.3"},"devDependencies":{"vite":"6.3.5","tailwindcss":"3.4.17","postcss":"8.5.3","autoprefixer":"10.4.21"}}

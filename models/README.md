@@ -1,0 +1,1 @@
+Training writes one bundle per MLflow run and updates active.txt atomically. Restart the API after changing the active bundle. Only load artifacts from a trusted source because joblib deserialization executes Python code.

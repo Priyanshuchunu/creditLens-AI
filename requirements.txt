@@ -1,0 +1,16 @@
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
+xgboost==2.1.4
+lightgbm==4.6.0
+shap==0.47.2
+optuna==4.3.0
+mlflow==2.22.2
+xlrd==2.0.1
+fastapi==0.115.12
+uvicorn==0.34.2
+sqlalchemy==2.0.40
+psycopg[binary]==3.2.9
+python-dotenv==1.1.0
+pytest==8.3.5
+httpx==0.28.1

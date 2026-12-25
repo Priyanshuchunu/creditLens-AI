@@ -1,0 +1,51 @@
+{
+  "family": "creditlens-ai",
+  "networkMode": "awsvpc",
+  "requiresCompatibilities": [
+    "FARGATE"
+  ],
+  "cpu": "2048",
+  "memory": "4096",
+  "runtimePlatform": {
+    "cpuArchitecture": "X86_64",
+    "operatingSystemFamily": "LINUX"
+  },
+  "executionRoleArn": "__EXECUTION_ROLE_ARN__",
+  "containerDefinitions": [
+    {
+      "name": "creditlens",
+      "image": "__ECR_IMAGE_DIGEST_URI__",
+      "essential": true,
+      "portMappings": [
+        {
+          "containerPort": 8000,
+          "protocol": "tcp"
+        }
+      ],
+      "secrets": [
+        {
+          "name": "DATABASE_URL",
+          "valueFrom": "__DATABASE_URL_SECRET_ARN__"
+        }
+      ],
+      "environment": [
+        {
+          "name": "OMP_NUM_THREADS",
+          "value": "2"
+        },
+        {
+          "name": "OPENBLAS_NUM_THREADS",
+          "value": "2"
+        }
+      ],
+      "logConfiguration": {
+        "logDriver": "awslogs",
+        "options": {
+          "awslogs-group": "__LOG_GROUP__",
+          "awslogs-region": "__AWS_REGION__",
+          "awslogs-stream-prefix": "creditlens"
+        }
+      }
+    }
+  ]
+}

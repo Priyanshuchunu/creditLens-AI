@@ -1,0 +1,12 @@
+/.venv/
+/data/*.zip
+/models/*.joblib
+/models/active.txt
+/*.db
+/mlruns/
+/mlartifacts/
+/frontend/node_modules/
+/frontend/dist/
+__pycache__/
+.pytest_cache/
+.env
